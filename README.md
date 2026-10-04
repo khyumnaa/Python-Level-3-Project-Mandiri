@@ -15,4 +15,9 @@ Bot Kuis merupakan chatbot yang edukatif yang mengajak pengguna menguji pengetah
 - Menambahkan tampilan hasil akhir beserta pesan beradasarkan skor yang diperoleh pengguna
 - Melakukan uji coba untuk memastikan seluruh fitur berjalan dengan baik tanpa error
 - Memperbaiki jika ditemukan kesalahan
-- Mempublikasikan bot 
+- Mempublikasikan bot
+## Peluang Improvement
+1. Tingkat Kesulitan
+2. Kategori Soal
+3. Streak System
+4. Menambahkan Button
